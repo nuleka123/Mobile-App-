@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">QuickMeds</string>
+
+    <!-- Login -->
+    <string name="login_title">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="new_user_register">New user? Register</string>
+
+    <!-- Register -->
+    <string name="register_title">Register</string>
+    <string name="hint_username">Full Name</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Register</string>
+    <string name="already_user_login">Already have an account? Login</string>
+
+    <!-- Dashboard / Tabs -->
+    <string name="home_title">Home</string>
+    <string name="favourites_title">My Favourites</string>
+    <string name="cart_title">My Cart</string>
+    <string name="profile_title">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Logout</string>
+
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="MyOrders">MyOrders</string>
+    <string name="EditLocation">EditLocation</string>
+</resources>
